@@ -67,7 +67,7 @@ main{flex:1;position:relative;min-height:0}.screen{display:none;position:absolut
 @media(max-height:620px) and (min-width:601px){.board .btn.sm{padding:2px 14px;font-size:16px;box-shadow:none}.board .epc b{margin-bottom:4px;font-size:20px}.board a.epc span{padding:2px 14px}}
 
 /* Episode 3 */
-.kam .cover.on{background-image:url(kamchatka.webp?v=701bb3);background-color:#0f86ea;background-position:50% 70%}.kam .menu.on{background-image:url(kamchatka-day.webp?v=50579d);background-position:30% 50%}
+.kam .cover.on{background-image:url(kamchatka.webp?v=bd2ddd);background-color:#0f86ea;background-position:50% 70%}.kam .menu.on{background-image:url(kamchatka-day.webp?v=50579d);background-position:30% 50%}
 .b3{grid-template-rows:repeat(3,minmax(0,1fr)) auto;gap:10px 24px}.b3 .worldbox{grid-row:1/5}.b3 a.epc span{padding:6px 16px 8px}.b3 .epc b{margin-bottom:6px}.b3 .btn.sm{padding:6px 18px}
 @media(max-width:760px),(max-aspect-ratio:1/1){.kam .cover.on{background-size:auto 72%;background-position:27% 100%;background-repeat:no-repeat}.b3{grid-template-rows:minmax(0,1.1fr) repeat(3,minmax(0,1fr)) auto;gap:9px}.b3 .worldbox{grid-row:auto}.b3 .btn.sm{display:none}.b3 .epc b{margin-bottom:0}}
 @media(max-height:760px) and (min-width:761px){.b3 .btn.sm{display:none}.b3 .epc b{margin-bottom:0}}

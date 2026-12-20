@@ -2,24 +2,24 @@
 (function(){
 var d=document,root=d.documentElement,me=d.currentScript,video=!!me&&me.hasAttribute('data-video'),SPIN=2600;
 var css=d.createElement('style');
-css.textContent='#ld{position:fixed;inset:0;z-index:2147483000;display:none;flex-direction:column;align-items:center;justify-content:center;gap:min(4vh,30px);padding:20px;text-align:center;cursor:wait;touch-action:none;user-select:none;-webkit-user-select:none;background:transparent;color:#fff;font:400 clamp(26px,4.4vmin,44px)/1.2 Lilita,"Arial Black",sans-serif}'
-+'#ld.on{display:flex}#ld.full{background:#14386f radial-gradient(circle at 50% 42%,#2a69ad,#14386f 62%)}#ld>*{visibility:hidden}#ld.see>*{visibility:visible}'
+css.textContent='#ld{position:fixed;inset:0;z-index:2147483000;display:none;flex-direction:column;align-items:center;justify-content:center;gap:min(4vh,30px);padding:20px;text-align:center;cursor:wait;touch-action:none;user-select:none;-webkit-user-select:none;background:transparent;color:#fff;font:400 clamp(28px,4.6vmin,46px)/1.2 "Patrick Hand",Andika,Arial,sans-serif}'
++'#ld.on{display:flex}#ld.full{background:#0b535a radial-gradient(circle at 50% 42%,#1c8b94,#0b535a 62%)}#ld>*{visibility:hidden}#ld.see>*{visibility:visible}'
 +'#ld .cmp{position:relative;width:min(56vmin,320px);aspect-ratio:1;flex:none}#ld svg{position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block;overflow:visible}'
 +'#ld .ndl{position:absolute;inset:0;will-change:transform;animation:ldspin '+SPIN+'ms cubic-bezier(.45,.05,.4,1) infinite}'
 +'@keyframes ldspin{0%{transform:rotate(0)}12%{transform:rotate(-24deg)}62%{transform:rotate(752deg)}74%{transform:rotate(704deg)}84%{transform:rotate(730deg)}92%{transform:rotate(715deg)}100%{transform:rotate(720deg)}}'
 +'@keyframes ldsway{50%{transform:rotate(24deg)}}'
-+'#ld p{margin:0;min-height:1.2em;max-width:16em;-webkit-text-stroke:7px #1d1420;paint-order:stroke fill}'
-+'#ld a{font:400 22px/1.2 Lilita,"Arial Black",sans-serif;color:#1d1420;background:#ffd23f;border:3px solid #1d1420;border-radius:14px;padding:13px 24px;text-decoration:none;cursor:pointer}#ld a[hidden]{display:none}#ld a:focus-visible{outline:4px solid #fff;outline-offset:3px}'
++'#ld p{margin:0;min-height:1.2em;max-width:16em;-webkit-text-stroke:7px #24323b;paint-order:stroke fill}'
++'#ld a{font:400 22px/1.2 "Patrick Hand",Andika,Arial,sans-serif;color:#24323b;background:#ffb9a3;border:3px solid #24323b;border-radius:14px;padding:13px 24px;text-decoration:none;cursor:pointer}#ld a[hidden]{display:none}#ld a:focus-visible{outline:4px solid #fff;outline-offset:3px}'
 +'@media(prefers-reduced-motion:reduce){#ld .ndl{animation:ldsway 5s ease-in-out infinite}}@media print{#ld{display:none!important}}';
 (d.head||root).appendChild(css);
 
 var ticks='';for(var i=0;i<24;i++)ticks+='<path d="M100 34v'+(i%6?6:0)+'" transform="rotate('+i*15+' 100 100)"/>';
 var box=d.createElement('div');box.id='ld';
-box.innerHTML='<div class="cmp" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="10" r="9" fill="none" stroke="#1d1420" stroke-width="11"/><circle cx="100" cy="10" r="9" fill="none" stroke="#e2a12e" stroke-width="5"/>'
-+'<circle cx="100" cy="104" r="88" fill="#1d1420"/><circle cx="100" cy="104" r="83" fill="#e2a12e"/><path d="M30 78A75 75 0 0 1 92 29" fill="none" stroke="#ffe39a" stroke-width="6" stroke-linecap="round"/><circle cx="100" cy="104" r="69" fill="#fff6dc" stroke="#1d1420" stroke-width="5"/>'
+box.innerHTML='<div class="cmp" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="10" r="9" fill="none" stroke="#24323b" stroke-width="11"/><circle cx="100" cy="10" r="9" fill="none" stroke="#e2a12e" stroke-width="5"/>'
++'<circle cx="100" cy="104" r="88" fill="#24323b"/><circle cx="100" cy="104" r="83" fill="#e2a12e"/><path d="M30 78A75 75 0 0 1 92 29" fill="none" stroke="#ffe39a" stroke-width="6" stroke-linecap="round"/><circle cx="100" cy="104" r="69" fill="#fff6dc" stroke="#24323b" stroke-width="5"/>'
 +'<g transform="translate(0 4)"><g stroke="#8a6a3c" stroke-width="3" stroke-linecap="round">'+ticks+'</g><path d="M100 62l9 29 29 9-29 9-9 29-9-29-29-9 29-9z" fill="#f0d9a4"/>'
-+'<g font-family="Lilita,Arial Black,sans-serif" font-size="23" text-anchor="middle" fill="#1d1420"><text x="100" y="57" fill="#c9281f">N</text><text x="152" y="108">E</text><text x="100" y="160">S</text><text x="47" y="108">W</text></g></g></svg>'
-+'<div class="ndl" style="transform-origin:50% 52%"><svg viewBox="0 0 200 200"><g transform="translate(0 4)" stroke="#1d1420" stroke-width="4.5" stroke-linejoin="round"><path d="M100 61l11 39H89z" fill="#e5352b"/><path d="M100 139l11-39H89z" fill="#2f6fb5"/><circle cx="100" cy="100" r="9" fill="#ffd23f"/></g></svg></div></div>'
++'<g font-family="Andika,Arial,sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#24323b"><text x="100" y="57" fill="#c9281f">N</text><text x="152" y="108">E</text><text x="100" y="160">S</text><text x="47" y="108">W</text></g></g></svg>'
++'<div class="ndl" style="transform-origin:50% 52%"><svg viewBox="0 0 200 200"><g transform="translate(0 4)" stroke="#24323b" stroke-width="4.5" stroke-linejoin="round"><path d="M100 61l11 39H89z" fill="#e5352b"/><path d="M100 139l11-39H89z" fill="#0f7f89"/><circle cx="100" cy="100" r="9" fill="#ffd23f"/></g></svg></div></div>'
 +'<p role="status"></p><a href="#" hidden></a>';
 var say=box.querySelector('p'),link=box.querySelector('a'),ndl=box.querySelector('.ndl');
 root.appendChild(box);

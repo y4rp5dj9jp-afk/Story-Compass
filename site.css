@@ -90,3 +90,5 @@ main{flex:1;position:relative;min-height:0}.screen{display:none;position:absolut
 .btn{background:#ffb9a3}.btn:hover{background:#ffcdbd}.top,.bar,.tabs{background:#0f6b73}.bar .btn{border-color:var(--ink)}.bar #back{border-color:#fff}.bar #back:hover{background:#0b535a}
 .panel h1,.btn,.brand,.cc b,.epc b,.tiles b,.tabs a,.ttl,.stop b{-webkit-text-stroke:.022em currentColor}.shut b{-webkit-text-stroke:0}
 .tabs [aria-current]{background:#ffb9a3;border-color:#ffb9a3}.menu .place{background:#0f6b73;color:#fff}.sun{background:#fdf0c9}.tiles img{background:#fdf0c9}
+/* Logo: Story Compass with a small Learning under it */
+.brand span{display:block;line-height:1}.brand small{display:block;font:700 .56em/1 Andika,sans-serif;letter-spacing:.14em;margin-top:7px;-webkit-text-stroke:0;color:#bfe6df}

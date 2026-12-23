@@ -18,18 +18,20 @@
 @media(max-width:760px),(max-aspect-ratio:1/1){.trail{height:auto;flex:none;grid-template-rows:none;grid-auto-rows:minmax(64px,auto)}.cc span{padding:5px 12px}}
 @media(max-height:480px) and (min-width:601px){.trail{height:auto;flex:none;grid-template-rows:none;grid-auto-rows:auto}}
 
-/* Seasons (Dec 23) */
-.seasons{display:flex;gap:clamp(14px,2vw,26px);width:min(62%,820px);height:min(58vh,470px)}
-.sn{flex:1;min-width:0;display:flex;flex-direction:column;background:#fff;color:var(--ink);text-decoration:none;border:4px solid var(--ink);border-radius:20px;overflow:hidden}
-a.sn:hover{background:#e8f6f3}a.sn:hover i img{transform:rotate(-4deg) scale(1.04)}
-.sn i{flex:1;min-height:0;display:grid;place-items:center;background:radial-gradient(circle,#4fb3b5,#0f6b73);border-bottom:4px solid var(--ink)}
-.sn i img{width:74%;height:82%;object-fit:contain;transition:transform .3s}
-.sn span{flex:none;padding:10px 18px 14px;line-height:1.2}
-.sn small{display:block;font-size:17px;font-weight:700}
-.sn b{display:block;font:400 clamp(24px,2.3vw,34px)/1.1 "Patrick Hand",Andika,sans-serif;margin-top:2px}
-.sn em{display:block;font-style:normal;font-size:16px;margin-top:4px;color:#3d4f5a}
-.soon{background:#e9e4dc;cursor:default}.soon i{background:radial-gradient(circle,#8aa3a6,#4d6366)}.soon i img{opacity:.85;filter:saturate(.75)}
-.soon span{color:#56626a}
+/* Seasons (Dec 23): just the origami with a small label */
+.fire .links{margin-top:auto}
+.seasons{display:flex;gap:clamp(18px,3vw,44px);align-items:flex-start;margin-top:clamp(4px,2vh,24px)}
+.sn{display:flex;flex-direction:column;align-items:center;width:clamp(150px,13vw,210px);color:var(--ink);text-decoration:none;text-align:center}
+.sn i{display:block;width:100%;aspect-ratio:1;filter:drop-shadow(0 6px 10px rgba(0,0,0,.55))}
+.sn i img{width:100%;height:100%;object-fit:contain;transition:transform .3s}
+a.sn:hover i img,a.sn:focus-visible i img{transform:translateY(-6px) rotate(-4deg)}
+.sn span{margin-top:8px;background:#fff;border:3px solid var(--ink);border-radius:14px;padding:5px 14px 7px;line-height:1.15}
+a.sn:hover span{background:#e8f6f3}
+.sn small{display:block;font-size:14px;font-weight:700}
+.sn b{display:block;font:400 clamp(18px,1.4vw,22px)/1.1 "Patrick Hand",Andika,sans-serif;margin-top:1px}
+.sn em{display:none}
+.sn.soon{cursor:default;border:0;background:none;padding:0;box-shadow:none;outline:0}.soon i{filter:grayscale(.4) brightness(.8) drop-shadow(0 6px 10px rgba(0,0,0,.55))}.soon i img{transform:scale(.82) rotate(6deg)}
+.soon span{background:#e2ddd5;color:#56626a}
 .fire h1 small{display:block;font-size:.45em;-webkit-text-stroke:6px var(--ink);letter-spacing:.04em}
 .rowwrap{position:relative;width:min(68%,1000px)}
 .fire .trail.row{display:flex;width:auto;height:auto;flex:none;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 2px;padding:2px 2px 10px;grid-template-rows:none;scrollbar-width:thin;scrollbar-color:#ffb9a3 rgba(11,83,90,.6)}
@@ -42,13 +44,11 @@ a.sn:hover{background:#e8f6f3}a.sn:hover i img{transform:rotate(-4deg) scale(1.0
 .arr{position:absolute;top:calc(50% - 32px);width:52px;height:52px;border-radius:50%;border:4px solid var(--ink);background:#ffb9a3;color:var(--ink);font:700 34px/1 "Patrick Hand",sans-serif;cursor:pointer;z-index:2;padding:0 0 4px}
 .arr.l{left:-20px}.arr.r{right:-20px}.arr:hover{background:#ffd0c2}
 @media(hover:none){.arr{display:none}}
-@media(max-height:620px) and (min-width:761px){.seasons{height:min(60vh,380px)}.sn span{padding:6px 14px 8px}.row .cc{height:clamp(190px,46vh,260px)}}
-@media(max-width:760px),(max-aspect-ratio:1/1){.seasons{width:auto;height:auto;flex-direction:column;gap:12px}
-.sn{flex-direction:row;height:auto;min-height:min(20vh,150px)}.sn i{flex:none;width:40%;border-bottom:0;border-right:4px solid var(--ink)}.sn span{flex:1;min-width:0;align-self:center;padding:8px 14px}
-.sn b{font-size:clamp(20px,6vw,26px)}
+@media(max-height:620px) and (min-width:761px){.row .cc{height:clamp(190px,46vh,260px)}}
+@media(max-width:760px),(max-aspect-ratio:1/1){.seasons{gap:18px;justify-content:flex-start}.sn{width:min(40vw,170px)}.sn b{font-size:18px}
 .rowwrap{width:auto;margin:0 calc(-1*max(3vw,16px))}.fire .trail.row{padding:2px max(3vw,16px) 10px;scroll-padding:0 max(3vw,16px)}
 .row .cc{width:min(58vw,250px);height:min(44vh,330px)}.row .cc b,.row .shut b{font-size:18px}}
-@media(max-height:480px) and (min-width:601px){.sn i{display:none}.seasons{height:auto}.row .cc{height:max(150px,calc(100vh - 190px));width:200px}.row .cc>img,.row .cc>i{display:block;height:42%}.row .cc>i{display:grid}.fire h1 small{display:inline;font-size:.6em}}
+@media(max-height:480px) and (min-width:601px){.sn{width:130px}.seasons{margin-top:0}.row .cc{height:max(150px,calc(100vh - 190px));width:200px}.row .cc>img,.row .cc>i{display:block;height:42%}.row .cc>i{display:grid}.fire h1 small{display:inline;font-size:.6em}}
 </style></head>
 <body class="home"><header class="top"><a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="40" height="40"><span>Story Compass <small>Learning</small></span></a><nav aria-label="Main"><a href="index.html#seasons">Episodes</a><a href="teachers.html">For teachers</a></nav></header>
 <main><section class="screen intro" data-id="hello" data-prev=""><div class="txt"><h1 tabindex="-1">Meet the Traveler</h1><p class="bubble">Hello! I travel around the world with my guitar, my map and my compass. I never fly. I go slowly, by train, bus and ferry, so I can meet people.</p><p class="go"><a class="btn" data-next href="#strange">Next</a><span class="dots" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></p></div><p class="vh">The Traveler, a bearded man with a ponytail, plays his guitar by a campfire on a hill at night.</p></section>

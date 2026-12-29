@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="assets/icon.png"><title>Dance Along: Where Is the Fox?</title>
+<meta name="description" content="A dance-along video for 1st grade. The Traveler and the little fox dance to “Where Is the Fox?” in Cappadocia, Türkiye. Copy the moves like a mirror, and make fox ears when you see “Fox Freeze”."><meta name="claude:search" content="A dance-along video for 1st grade. The Traveler and the little fox dance to “Where Is the Fox?” in Cappadocia, Türkiye. Copy the moves like a mirror, and make fox ears when you see “Fox Freeze”.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><script src="loader.js?v=b8948e" data-video></script>
+<style>:root{color-scheme:dark}*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:#0b535a;color:#fff6e0;font:18px/1.4 Lilita,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:14px;overflow-x:clip}
+#stage{position:relative;width:min(100%,calc((100vh - 110px)*16/9));max-width:1600px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#2a2016}
+video{width:100%;height:100%;display:block}
+#big{position:absolute;inset:0;border:0;background:rgba(20,14,8,.12);cursor:pointer;display:grid;place-items:center}#big[hidden]{display:none}#big span{display:grid;place-items:center;width:clamp(76px,15vw,132px);aspect-ratio:1;border-radius:50%;background:#e5533d;border:6px solid #1d1420}#big svg{width:46%;margin-left:8%}
+.bar{display:flex;gap:10px;align-items:center;width:min(100%,calc((100vh - 110px)*16/9));max-width:1600px;flex-wrap:wrap}
+.bar button{font:inherit;min-height:48px;padding:0 20px;border-radius:14px;border:3px solid #24323b;background:#ffb9a3;color:#24323b;cursor:pointer}.bar button[aria-pressed=false]{background:#cfe3e1}button:focus-visible,input:focus-visible{outline:4px solid #7bdff2;outline-offset:2px}
+input{flex:1 1 140px;min-width:100px;height:48px;accent-color:#ffb9a3}
+.home{position:fixed;left:12px;top:12px;z-index:9;background:#ffb9a3;color:#24323b;border:2.5px solid #24323b;border-radius:10px;padding:9px 14px;font:400 18px/1.2 "Patrick Hand",Arial,sans-serif;text-decoration:none}:fullscreen .home{display:none}@font-face{font-family:"Patrick Hand";src:url(font-patrick.woff2);size-adjust:118%;font-display:swap}
+#stage{width:min(100%,calc((100vh - 140px)*16/9))}video{background:#2a1540}#tip{margin:0;font:400 22px/1.3 "Patrick Hand",Arial,sans-serif;text-align:center}</style></head><body><a class="home" href="look-up.html#dance" id="home">Back to Look Up!</a>
+<div id="stage"><video id="v" src="look-up-dance.mp4?v=1da01a" poster="look-up-dance.webp?v=96f147" controls playsinline preload="metadata" aria-label="The Traveler dances on a stage in Cappadocia at sunset, and the little fox dances beside him"></video></div>
+<p id="tip">Stand up and make some space. Dance like a mirror!</p>
+<script>(function(){var v=document.getElementById('v'),ok;window.film={ready:new Promise(function(r){ok=r})};['loadedmetadata','error','suspend'].forEach(function(e){v.addEventListener(e,ok)});if(v.readyState||v.error)ok();setTimeout(ok,6000);
+v.addEventListener('error',function(){document.getElementById('tip').textContent='The video didn’t load. Check the internet and open this page again.'});
+document.getElementById('home').onclick=function(){try{sessionStorage.setItem('goto','dance')}catch(e){}}})()</script></body></html>
